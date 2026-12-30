@@ -1,0 +1,8 @@
+{
+  "filename": "lumiHumanAll.db_1.22.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "lumiHumanAll.db",
+  "source_ver": "src/contrib/lumiHumanAll.db_1.22.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/lumiHumanAll.db_1.22.0.tar.gz",
+  "version": "1.22.0"
+}
